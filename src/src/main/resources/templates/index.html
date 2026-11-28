@@ -126,7 +126,7 @@
       <div class="project-stack">
         <span class="stack-tag" th:each="tech : ${project.techStack}" th:text="${tech}">Tech</span>
       </div>
-      <a th:href="https://github.com/pxd27519" target="_blank" class="project-github">
+      <a th:href="${project.githubUrl}" target="_blank" class="project-github">
         View on GitHub →
       </a>
     </div>
