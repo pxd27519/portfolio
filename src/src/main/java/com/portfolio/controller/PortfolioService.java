@@ -85,18 +85,6 @@ public class PortfolioService {
                         .build(),
 
                 Project.builder()
-                        .number("02")
-                        .title("Data Maintenance System")
-                        .description("Modular microservices architecture for enterprise data management "
-                                + "— each service independently deployable via Docker containers "
-                                + "orchestrated on Kubernetes. Circuit breaker patterns for fault "
-                                + "tolerance. Automated Postman & Bruno test suites integrated into CI pipeline.")
-                        .techStack(List.of("Java", "Spring Boot", "PostgreSQL",
-                                "Docker", "Kubernetes", "Angular", "Postman"))
-                        .githubUrl("https://github.com/pooja-dixit/data-maintenance-system")
-                        .build(),
-
-                Project.builder()
                         .number("03")
                         .title("Portfolio Website")
                         .description("Personal developer portfolio built as a Spring Boot + Thymeleaf MVC application, containerized "
