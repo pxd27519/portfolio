@@ -19,7 +19,7 @@ public class PortfolioService {
         return PortfolioData.builder()
                 .name("Pooja Dixit")
                 .title("Java Spring Boot Developer")
-                .tagline("Java Spring Boot Developer· 2+ Years @ TCS")
+                .tagline("Java Spring Boot Developer · 3+ Years @ TCS")
                 .location("Gandhinagar, Gujarat")
                 .email("pooja.dixit1920@gmail.com")
                 .phone("+91-9054445949")
@@ -27,10 +27,7 @@ public class PortfolioService {
                 .githubUrl("https://github.com/pxd27519")
 
                 // Stats
-                .yearsExperience("2+")
-                .microservicesBuilt("5+")
-                .apiSpeedGain("30%")
-                .testCoverage("90%+")
+                .yearsExperience("3+")
 
                 // Skills
                 .skills(buildSkills())
@@ -46,41 +43,31 @@ public class PortfolioService {
 
     private List<Skill> buildSkills() {
         return List.of(
-                Skill.builder()
-                        .category("Backend")
-                        .items(List.of("Java 17", "Spring Boot", "Spring Security",
-                                "Hibernate/JPA", "REST APIs", "JWT", "OAuth 2.0"))
-                        .build(),
+                Skill.builder().category("Backend")
+                        .items(List.of("Java 17", "Spring Boot 3.x", "Spring Security", "Hibernate/JPA",
+                                "REST APIs", "Resilience4j", "Spring MVC")).build(),
 
-                Skill.builder()
-                        .category("Microservices")
-                        .items(List.of("Docker", "API Gateway",
-                                "Circuit Breaker", "Resilience4j"))
-                        .build(),
+                Skill.builder().category("Messaging & Cache")
+                        .items(List.of("Apache Kafka", "Redis", "@Cacheable", "@CacheEvict")).build(),
 
-                Skill.builder()
-                        .category("Cloud")
-                        .items(List.of("GCP (ACE Certified)", "AWS (Dev Certified)",
-                                "Cloud Run", "GKE", "IAM"))
-                        .build(),
+                Skill.builder().category("Databases")
+                        .items(List.of("MySQL", "PostgreSQL", "Apache Cassandra", "SQL Query Optimization")).build(),
 
-                Skill.builder()
-                        .category("Data & Testing")
-                        .items(List.of("PostgreSQL", "MySQL",
-                                "JUnit 5", "Mockito", "TDD"))
-                        .build(),
+                Skill.builder().category("Data Processing")
+                        .items(List.of("Python", "JSON", "ETL / Data Pipelines", "Data Validation", "Data Migration")).build(),
 
-                Skill.builder()
-                        .category("CI/CD & Tools")
-                        .items(List.of("Jenkins", "Git", "Maven",
-                                "Postman", "Bruno", "JIRA", "IntelliJ"))
-                        .build(),
+                Skill.builder().category("Cloud & DevOps")
+                        .items(List.of("GCP (ACE Certified)", "AWS (Dev Certified)", "Docker", "Jenkins",
+                                "GitHub Actions", "CI/CD")).build(),
 
-                Skill.builder()
-                        .category("Architecture")
-                        .items(List.of("Microservices", "Agile/Scrum",
-                                "RBAC Design", "System Design", "SAGA Pattern"))
-                        .build()
+                Skill.builder().category("Patterns")
+                        .items(List.of("Microservices Architecture", "RBAC", "Event-Driven Architecture")).build(),
+
+                Skill.builder().category("Testing & Docs")
+                        .items(List.of("JUnit 5", "Mockito", "MockMvc")).build(),
+
+                Skill.builder().category("Tools")
+                        .items(List.of("Git", "Maven", "IntelliJ IDEA", "Postman", "JIRA", "VS Code")).build()
         );
     }
 
@@ -89,12 +76,11 @@ public class PortfolioService {
                 Project.builder()
                         .number("01")
                         .title("Employee Management System")
-                        .description("Full-stack RBAC system with Admin, Manager, and Employee roles "
-                                + "using Spring Security + JWT. Normalized MySQL schema with composite "
-                                + "DB indexing achieving 25% faster data retrieval. RESTful APIs "
-                                + "consumed by Angular frontend, documented via Swagger/OpenAPI.")
-                        .techStack(List.of("Java", "Spring Boot", "Spring Security",
-                                "JWT", "Angular", "MySQL", "Swagger"))
+                        .description("Full-stack RBAC system with Admin, Manager and Employee roles built on Spring Boot 3.2 and MySQL. "
+                                + "Endpoints secured with Spring Security and JWT, APIs documented with Swagger/OpenAPI 3, "
+                                + "Angular 17 frontend with route guards and JWT interceptors, and CI/CD via GitHub Actions.")
+                        .techStack(List.of("Java 17", "Spring Boot 3.2", "Spring Security", "JWT",
+                                "Angular 17", "MySQL", "Swagger", "GitHub Actions"))
                         .githubUrl("https://github.com/pooja-dixit/employee-management-system")
                         .build(),
 
@@ -113,11 +99,11 @@ public class PortfolioService {
                 Project.builder()
                         .number("03")
                         .title("Portfolio Website")
-                        .description("Personal developer portfolio built with Spring Boot + Thymeleaf. "
-                                + "Server-side rendering with clean MVC architecture, animated frontend, "
-                                + "and REST API endpoint for portfolio data. Deployed and hosted on GitHub.")
-                        .techStack(List.of("Java 17", "Spring Boot", "Thymeleaf",
-                                "REST API", "Maven", "HTML/CSS/JS"))
+                        .description("Personal developer portfolio built as a Spring Boot + Thymeleaf MVC application, containerized "
+                                + "with Docker and deployed on Render with Spring Actuator health monitoring. "
+                                + "Full test coverage using JUnit 5, Mockito and MockMvc.")
+                        .techStack(List.of("Java 17", "Spring Boot 3.2", "Thymeleaf", "Docker",
+                                "Maven", "Spring Actuator"))
                         .githubUrl("https://github.com/pxd27519/portfolio")
                         .build()
         );
